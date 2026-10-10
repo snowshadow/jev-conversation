@@ -179,4 +179,4 @@ npm run smoke   # 三轮真实 Jev 与回复模型调用，会产生 API 用量
 
 ## 许可
 
-[MIT](LICENSE)。版权行可以改成发布时要使用的名字。
+[MIT](LICENSE)

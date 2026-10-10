@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>对话</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" id="brand" href="/" aria-label="对话首页"><span class="brand-mark" id="brand-mark">话</span><span><span id="brand-name">对话</span><span class="brand-sub" id="brand-tagline">Jev Conversation</span></span></a>
+    <button class="new-chat" id="new-chat"><span aria-hidden="true">＋</span> 新的对话</button>
+    <div class="list-heading">我的对话</div>
+    <nav id="sessions" aria-label="聊天记录"></nav>
+    <div class="sidebar-note"><span class="small-dot"></span>你的聊天，单独保存<p>这里不混入脚本或其他客户端的对话。</p></div>
+  </aside>
+  <main>
+    <header class="chat-header">
+      <div class="person"><span class="avatar" id="avatar-mark">角</span><div><h1 id="character-name">角色</h1><p id="character-tagline">正在读取角色信息</p></div></div>
+      <span class="connection" id="connection">连接中</span>
+    </header>
+    <section class="conversation" id="conversation" aria-label="对话内容">
+      <div class="conversation-inner" id="messages"></div>
+    </section>
+    <section class="composer-area">
+      <div id="notice" role="status" aria-live="polite"></div>
+      <form id="composer" class="composer">
+        <label class="sr-only" id="message-label" for="message">给角色发消息</label>
+        <textarea id="message" rows="2" maxlength="32000" placeholder="想说什么，都可以慢慢说。" autofocus></textarea>
+        <div class="composer-bottom"><span>Enter 发送 <span class="key-separator">·</span> Shift + Enter 换行</span><button id="send" type="submit" disabled>发送 <span aria-hidden="true">↗</span></button><button id="stop" type="button" hidden>停止生成</button></div>
+      </form>
+      <p class="footer-note" id="footer-note">这是 AI 角色。聊天记录保存在当前浏览器，刷新后可以继续。</p>
+    </section>
+  </main>
+</body>
+</html>

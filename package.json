@@ -1,0 +1,14 @@
+{
+  "name": "jev-conversation",
+  "version": "0.1.0",
+  "description": "Local conversation service: Jev scores interaction strategies, then a character model replies.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  }
+}

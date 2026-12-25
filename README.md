@@ -179,4 +179,4 @@ npm run smoke   # 三轮真实 Jev 与回复模型调用，会产生 API 用量
 
 ## 许可
 
-[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)（[MITNC-1.0](https://github.com/the-shop/mitnc)）
+[MIT + No Capture (MITNC-1.1)](LICENSE)（[MITNC-1.1](https://github.com/the-shop/mitnc)）
